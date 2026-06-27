@@ -1,0 +1,151 @@
+IN THE HIGH COURT OF JUSTICE
+BUSINESS AND PROPERTY COURTS OF ENGLAND AND WALES
+COMMERCIAL COURT (KBD)
+
+CLAIM NO. CL-2026-000412
+
+BETWEEN:
+
+                        CRESTHOLM LOGISTICS LIMITED
+                                                                Claimant
+                              - and -
+
+                          VELTROS GROUP PLC
+                                                                Defendant
+
+
+________________________________________________________________
+              CLAIMANT'S SKELETON ARGUMENT
+                  FOR THE TRIAL OF LIABILITY
+________________________________________________________________
+
+
+INTRODUCTION
+
+1.  This skeleton is filed on behalf of the Claimant, Crestholm Logistics
+    Limited ("Crestholm"). The dispute arises out of the Defendant's
+    deliberate campaign to strip Crestholm of its most valuable customer
+    relationship, the long-term framework agreement with Northwind
+    Distribution ("the Northwind Contract"), and to poach Crestholm's senior
+    operations team in breach of their contractual obligations.
+
+2.  The Claimant advances three causes of action: (i) inducing breach of
+    contract; (ii) unlawful means conspiracy; and (iii) breach of confidence.
+    The Claimant also seeks damages and a final injunction.
+
+
+A.  INDUCING BREACH OF CONTRACT
+
+3.  The tort of inducing breach of contract is of long standing. In Lumley v
+    Gye (1853) 2 E&B 216 the court held that a person who knowingly and
+    intentionally procures a third party to break their contract with the
+    claimant commits an actionable wrong, even where the inducer is a
+    stranger to the contract. That principle applies directly to the
+    Defendant's approach to Northwind.
+
+4.  The modern boundaries of the tort were authoritatively restated by the
+    House of Lords in OBG Ltd v Allan [2007] UKHL 21. Their Lordships
+    confirmed that liability for inducing breach of contract requires
+    knowledge of the contract and an intention to procure its breach;
+    accessory liability does not extend to mere interference falling short of
+    breach. The Defendant plainly had the requisite knowledge: it had seen
+    the Northwind Contract during the abandoned 2024 merger discussions.
+
+5.  The requirement of knowledge and intention was examined in DC Thomson &
+    Co Ltd v Deakin [1952] Ch 646, where it was held that the defendant must
+    know of the contract and intend to bring about its breach, although
+    indirect procurement through unlawful means will also suffice. The
+    Defendant's conduct here was direct: it made an express offer to Northwind
+    conditional upon Northwind terminating its arrangement with Crestholm.
+
+6.  More recently, the Commercial Court confirmed in Fairfax International
+    Logistics Ltd v Brennan Holdings Ltd [2019] EWHC 1847 (Comm) that a
+    defendant who offers a financial inducement expressly conditioned on the
+    counterparty's termination of an existing supply contract will be taken to
+    have intended the breach, and cannot rely on a "legitimate competition"
+    defence. That is precisely the present case.
+
+
+B.  UNLAWFUL MEANS CONSPIRACY
+
+7.  The Defendant acted in concert with two former Crestholm managers. Where
+    two or more persons combine to injure the claimant by unlawful means, an
+    action in unlawful means conspiracy lies. In Stonegate Capital Partners
+    LLP v Redwood Procurement Ltd [2021] EWHC 3312 (Ch) the court held that
+    the unlawful means element is satisfied where the combination involves a
+    breach of the employees' contractual duties of fidelity, and that the
+    claimant need not show that injury was the predominant purpose of the
+    combination. The combination here involved clear breaches of the
+    managers' fidelity and confidentiality obligations.
+
+
+C.  BREACH OF CONFIDENCE
+
+8.  Crestholm's pricing model and customer margin data are confidential. The
+    Defendant obtained and exploited that information through the departing
+    managers. In Pemberton Aerospace Ltd v Delta Global Services Ltd [2023]
+    EWHC 892 (TCC) it was held that a competitor who receives a claimant's
+    confidential pricing information from a departing employee, knowing it to
+    be confidential, is liable in breach of confidence and may be restrained
+    from using it even after the information has entered limited circulation.
+
+
+D.  DAMAGES
+
+9.  Crestholm is entitled to be put in the position it would have occupied had
+    the wrongs not been committed. The fundamental measure of contractual and
+    tortious damages is set out in Hadley v Baxendale (1854) 9 Ex 341, under
+    which the claimant may recover losses arising naturally from the breach
+    and such losses as were within the reasonable contemplation of the
+    parties.
+
+10. The remoteness enquiry has since been refined. In Transfield Shipping Inc
+    v Mercator Shipping Inc (The Achilleas) [2008] UKHL 48 the House of Lords
+    held that a defendant is liable only for losses of a type for which it can
+    reasonably be taken to have assumed responsibility, and that the orthodox
+    contemplation test must be read in that light. Crestholm's lost Northwind
+    profits were plainly of a kind for which the Defendant assumed
+    responsibility, given its knowledge of the contract.
+
+11. Where a claimant elects to claim wasted expenditure rather than lost
+    profits, that too is recoverable: Anglia Television Ltd v Reed [1972] 1 QB
+    60. Crestholm incurred substantial onboarding and systems-integration
+    expenditure for Northwind which has been wholly wasted.
+
+12. Further, Crestholm is entitled to damages measured by the profits it would
+    have earned over the full remaining term of the Northwind Contract. In
+    Wrotham Park Estate Co Ltd v Parkside Homes Ltd [1974] 1 WLR 798 the court
+    awarded the claimant its full expectation loss representing the lost
+    profits on the contract, confirming that a claimant may recover the entire
+    stream of anticipated profits of which it has been deprived by the
+    defendant's wrong.
+
+
+E.  INJUNCTIVE RELIEF
+
+13. Crestholm seeks an interim and final injunction restraining the Defendant
+    from further use of the confidential information and from further
+    interference with the Northwind Contract. The governing principles for
+    interim injunctions are those in American Cyanamid Co v Ethicon Ltd [1975]
+    AC 396: the court asks whether there is a serious question to be tried,
+    whether damages would be an adequate remedy, and where the balance of
+    convenience lies.
+
+14. In the context of restraining wrongful competition and misuse of
+    confidential information, the court should also have regard to the
+    relative strength of the parties' cases on the evidence. In Series 5
+    Software Ltd v Clarke [1996] 1 All ER 853 the court confirmed that, where
+    the evidence permits, the apparent strength of each party's case is a
+    legitimate factor in assessing the balance of convenience under the
+    American Cyanamid framework.
+
+
+CONCLUSION
+
+15. For these reasons the Claimant invites the Court to find the Defendant
+    liable on each of the three causes of action, to award damages on the
+    bases set out above, and to grant the injunctive relief sought.
+
+
+                                            COUNSEL FOR THE CLAIMANT
+                                            27 June 2026
